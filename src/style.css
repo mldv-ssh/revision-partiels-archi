@@ -331,6 +331,6 @@ textarea.inp{min-height:96px;resize:vertical;line-height:1.5}
 .fig{margin:16px 0;background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-align:center}
 .fig svg{width:100%;max-width:520px;height:auto;color:var(--txt);display:block;margin:0 auto}
 .fig figcaption{color:var(--mut);font-size:13.5px;margin-top:8px}
-.wf{display:flex;flex-direction:column;gap:4px;flex:1 1 140px;font-size:13px;color:var(--mut)}
-.wf .inp{width:100%}
+.wf{display:flex;flex-direction:column;gap:4px;flex:1 1 auto;min-width:140px;font-size:13px;color:var(--mut)}
+.widget .row .wf .inp{width:100%;flex:none}
 .lesson ol li,.lesson ul li{margin:4px 0}

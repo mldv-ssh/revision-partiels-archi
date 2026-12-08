@@ -25,13 +25,13 @@ const CATS = {
 // ================== SCHÉMAS ==================
 // Empilement de couches (coupe) : [nom, épaisseur relative, couleur, détail]
 function stack(layers, opt={}){
-  const W = 420, x0 = 20, w = 210, unit = opt.unit || 15;
+  const W = 480, x0 = 16, w = 170, unit = opt.unit || 15;
   let y = 14, g = "";
   layers.forEach(([name, h, col, det]) => {
     const hh = Math.max(14, h*unit);
     g += `<rect x="${x0}" y="${y}" width="${w}" height="${hh}" fill="${col}" stroke="currentColor" stroke-width="1"/>`;
-    if(det === "tubes") for(let i=0;i<6;i++) g += `<circle cx="${x0+20+i*34}" cy="${y+hh/2}" r="5" fill="none" stroke="#ef4444" stroke-width="2.5"/>`;
-    if(det === "stones") for(let i=0;i<12;i++) g += `<circle cx="${x0+10+i*17.5}" cy="${y+hh/2+(i%2?3:-3)}" r="${5+(i%3)}" fill="none" stroke="currentColor" stroke-width="1"/>`;
+    if(det === "tubes") for(let i=0;i<6;i++) g += `<circle cx="${x0+18+i*27}" cy="${y+hh/2}" r="5" fill="none" stroke="#ef4444" stroke-width="2.5"/>`;
+    if(det === "stones") for(let i=0;i<12;i++) g += `<circle cx="${x0+10+i*13.6}" cy="${y+hh/2+(i%2?3:-3)}" r="${5+(i%3)}" fill="none" stroke="currentColor" stroke-width="1"/>`;
     if(det === "film") g += `<line x1="${x0}" y1="${y+hh/2}" x2="${x0+w}" y2="${y+hh/2}" stroke="#22d3ee" stroke-width="2" stroke-dasharray="6 3"/>`;
     g += `<line x1="${x0+w}" y1="${y+hh/2}" x2="${x0+w+18}" y2="${y+hh/2}" stroke="currentColor" stroke-width="1"/><text x="${x0+w+24}" y="${y+hh/2+4}" font-size="13" fill="currentColor">${name}</text>`;
     y += hh;
